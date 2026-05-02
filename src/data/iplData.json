@@ -1,0 +1,76 @@
+{
+  "season": "IPL 2026",
+  "teams": [
+    { "id": "csk", "name": "Chennai Super Kings", "short": "CSK", "emoji": "🦁", "captain": "Ruturaj Gaikwad", "titles": 5 },
+    { "id": "mi", "name": "Mumbai Indians", "short": "MI", "emoji": "🔵", "captain": "Hardik Pandya", "titles": 5 },
+    { "id": "rcb", "name": "Royal Challengers Bengaluru", "short": "RCB", "emoji": "🔴", "captain": "Rajat Patidar", "titles": 1 },
+    { "id": "kkr", "name": "Kolkata Knight Riders", "short": "KKR", "emoji": "💜", "captain": "Venkatesh Iyer", "titles": 3 },
+    { "id": "dc", "name": "Delhi Capitals", "short": "DC", "emoji": "🔷", "captain": "KL Rahul", "titles": 0 },
+    { "id": "rr", "name": "Rajasthan Royals", "short": "RR", "emoji": "👑", "captain": "Sanju Samson", "titles": 1 },
+    { "id": "pbks", "name": "Punjab Kings", "short": "PBKS", "emoji": "🦁", "captain": "Shreyas Iyer", "titles": 0 },
+    { "id": "srh", "name": "Sunrisers Hyderabad", "short": "SRH", "emoji": "🌅", "captain": "Pat Cummins", "titles": 1 },
+    { "id": "gt", "name": "Gujarat Titans", "short": "GT", "emoji": "⚡", "captain": "Shubman Gill", "titles": 1 },
+    { "id": "lsg", "name": "Lucknow Super Giants", "short": "LSG", "emoji": "🐘", "captain": "Rishabh Pant", "titles": 0 }
+  ],
+  "players": [
+    { "name": "Virat Kohli", "team": "RCB", "role": "Batsman", "country": "India", "runs": 589, "strikeRate": 148.2, "matches": 12, "recentForm": "🔥 On fire! 3 fifties in last 4 innings", "funFact": "King Kohli holds the record for most IPL centuries (8)!" },
+    { "name": "Jasprit Bumrah", "team": "MI", "role": "Bowler", "country": "India", "wickets": 19, "economy": 6.2, "matches": 11, "recentForm": "💀 Lethal! 4-wicket haul last match", "funFact": "Bumrah's yorkers are basically cheat codes in cricket!" },
+    { "name": "MS Dhoni", "team": "CSK", "role": "Wicket-Keeper", "country": "India", "runs": 180, "strikeRate": 165.0, "matches": 10, "recentForm": "⚡ Still finishing games at 44!", "funFact": "Thala has the fastest hands behind the stumps in IPL history!" },
+    { "name": "Ruturaj Gaikwad", "team": "CSK", "role": "Batsman", "country": "India", "runs": 502, "strikeRate": 138.4, "matches": 12, "recentForm": "📈 Consistent! 5 scores above 40", "funFact": "Gaikwad is CSK's future and present, handpicked by Dhoni!" },
+    { "name": "Travis Head", "team": "SRH", "role": "Batsman", "country": "Australia", "runs": 520, "strikeRate": 171.3, "matches": 12, "recentForm": "💥 Absolute carnage! 95 off 39 last game", "funFact": "Head's strike rate this season is the highest among top-10 scorers!" },
+    { "name": "Sunil Narine", "team": "KKR", "role": "All-Rounder", "country": "West Indies", "runs": 410, "wickets": 14, "strikeRate": 182.5, "economy": 6.8, "matches": 12, "recentForm": "🎪 Doing it all — bat and ball!", "funFact": "Narine opened the batting and now has a strike rate of 182.5!" },
+    { "name": "Rashid Khan", "team": "GT", "role": "Bowler", "country": "Afghanistan", "wickets": 17, "economy": 6.5, "matches": 12, "recentForm": "🎯 Miserly as ever! 2-18 last match", "funFact": "Rashid's googlies have more variations than a Bollywood plot!" },
+    { "name": "Jos Buttler", "team": "RR", "role": "Wicket-Keeper", "country": "England", "runs": 465, "strikeRate": 155.0, "matches": 11, "recentForm": "💣 Explosive! Century in last game", "funFact": "Buttler scored 4 centuries in IPL 2022 — a record season!" },
+    { "name": "Rishabh Pant", "team": "LSG", "role": "Wicket-Keeper", "country": "India", "runs": 432, "strikeRate": 162.5, "matches": 11, "recentForm": "🎭 Unpredictable genius! Reverse-scooped a yorker", "funFact": "Pant's comeback story is one of the greatest in cricket history!" },
+    { "name": "Shubman Gill", "team": "GT", "role": "Batsman", "country": "India", "runs": 478, "strikeRate": 142.8, "matches": 12, "recentForm": "👑 Mr. Reliable! 4 consecutive 40+ scores", "funFact": "Gill is the youngest captain to lead a team to IPL playoffs!" },
+    { "name": "Heinrich Klaasen", "team": "SRH", "role": "Wicket-Keeper", "country": "South Africa", "runs": 488, "strikeRate": 176.8, "matches": 12, "recentForm": "🔨 Smashing everything! 3 fifties in a row", "funFact": "Klaasen's strike rate against spin is over 200 — absolute madness!" },
+    { "name": "Hardik Pandya", "team": "MI", "role": "All-Rounder", "country": "India", "runs": 320, "wickets": 10, "strikeRate": 152.0, "economy": 8.2, "matches": 11, "recentForm": "💪 All-round impact every game", "funFact": "Pandya is one of the few who can hit sixes and take wickets in death overs!" },
+    { "name": "Yuzvendra Chahal", "team": "PBKS", "role": "Bowler", "country": "India", "wickets": 16, "economy": 7.1, "matches": 12, "recentForm": "🕷️ Spinning a web! Hat-trick alert last week", "funFact": "Chahal holds the all-time record for most IPL wickets (205+)!" },
+    { "name": "KL Rahul", "team": "DC", "role": "Batsman", "country": "India", "runs": 445, "strikeRate": 132.5, "matches": 12, "recentForm": "🧊 Cool and classy innings builder", "funFact": "KL Rahul has scored the fastest IPL fifty by an Indian — 14 balls!" },
+    { "name": "Pat Cummins", "team": "SRH", "role": "Bowler", "country": "Australia", "wickets": 15, "economy": 7.8, "matches": 11, "recentForm": "🎖️ Leading from the front as captain-bowler", "funFact": "Cummins scored the fastest fifty in IPL history — 14 balls in 2024!" }
+  ],
+  "currentMatches": [
+    {
+      "id": "m1",
+      "team1": "CSK",
+      "team2": "MI",
+      "venue": "Wankhede Stadium, Mumbai",
+      "status": "live",
+      "score1": "182/4 (18.2 ov)",
+      "score2": "Batting",
+      "highlight": "Gaikwad smashing it! CSK looking strong 💪"
+    },
+    {
+      "id": "m2",
+      "team1": "RCB",
+      "team2": "KKR",
+      "venue": "M. Chinnaswamy Stadium, Bengaluru",
+      "date": "2026-05-03",
+      "time": "15:30 IST",
+      "status": "upcoming",
+      "prediction": "RCB has home advantage but KKR's Narine is in lethal form!"
+    },
+    {
+      "id": "m3",
+      "team1": "DC",
+      "team2": "RR",
+      "venue": "Arun Jaitley Stadium, Delhi",
+      "date": "2026-05-03",
+      "time": "19:30 IST",
+      "status": "upcoming",
+      "prediction": "Buttler vs Delhi's bowling — fireworks expected! 💥"
+    }
+  ],
+  "standings": [
+    { "team": "CSK", "played": 12, "won": 9, "lost": 3, "points": 18, "nrr": "+0.825" },
+    { "team": "SRH", "played": 12, "won": 8, "lost": 4, "points": 16, "nrr": "+0.712" },
+    { "team": "KKR", "played": 12, "won": 8, "lost": 4, "points": 16, "nrr": "+0.548" },
+    { "team": "GT", "played": 12, "won": 7, "lost": 5, "points": 14, "nrr": "+0.320" },
+    { "team": "RR", "played": 12, "won": 6, "lost": 6, "points": 12, "nrr": "+0.115" },
+    { "team": "RCB", "played": 12, "won": 6, "lost": 6, "points": 12, "nrr": "-0.082" },
+    { "team": "MI", "played": 11, "won": 5, "lost": 6, "points": 10, "nrr": "-0.150" },
+    { "team": "DC", "played": 12, "won": 5, "lost": 7, "points": 10, "nrr": "-0.340" },
+    { "team": "LSG", "played": 11, "won": 4, "lost": 7, "points": 8, "nrr": "-0.625" },
+    { "team": "PBKS", "played": 12, "won": 2, "lost": 10, "points": 4, "nrr": "-1.280" }
+  ]
+}
